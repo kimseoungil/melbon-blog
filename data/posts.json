@@ -1,0 +1,14 @@
+[
+  {
+    "id": "opening-note",
+    "slug": "opening-note",
+    "title": "첫 장면의 온도",
+    "summary": "영화관 불이 꺼질 때와 하루가 끝날 때의 감정을 한 화면으로 묶는 개인 저널.",
+    "body": "이곳은 영화 리뷰와 일상을 함께 적어 내려가는 공간입니다.\n\n스크린 속 장면이 하루의 결을 어떻게 바꾸는지, 그리고 평범한 일상 안에서 어떤 문장이 오래 남는지 기록하려고 합니다.\n\n리뷰는 감상에 가깝고, 일상은 장면처럼 남기고 싶어요.",
+    "category": "Journal",
+    "publishedAt": "2026-03-13",
+    "readTime": "2 min read",
+    "featured": true,
+    "media": []
+  }
+]
